@@ -1,0 +1,129 @@
+.login-page {
+  height: 100vh; /* 👈 cambio clave */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  font-family: 'Segoe UI', Roboto, sans-serif;
+  padding: 20px;
+  box-sizing: border-box;
+  overflow: hidden; /* 👈 evita scroll */
+}
+
+.login-card {
+  background: white;
+  padding: 30px; /* 👈 reducido */
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  max-width: 380px; /* 👈 ligeramente menor */
+  max-height: 95vh; /* 👈 evita desbordes */
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.login-header {
+  text-align: center;
+  margin-bottom: 20px; /* 👈 reducido */
+}
+
+.login-header h2 {
+  margin: 0;
+  color: #333;
+  font-size: 24px; /* 👈 reducido */
+}
+
+.login-header p {
+  color: #777;
+  margin-top: 6px;
+  font-size: 14px;
+}
+
+.input-group {
+  position: relative;
+  margin-bottom: 18px; /* 👈 reducido */
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 6px;
+  color: #555;
+  font-weight: 500;
+  font-size: 13px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 10px 14px; /* 👈 reducido */
+  border: 2px solid #e1e1e1;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+  outline: none;
+}
+
+.input-group input:focus {
+  border-color: #667eea;
+}
+
+.btn-login {
+  width: 100%;
+  padding: 12px; /* 👈 reducido */
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-login:hover {
+  background: #5a6fd6;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+.btn-login:active {
+  transform: translateY(0);
+}
+
+/* Loading */
+.btn-login.is-loading .btn-text {
+  visibility: hidden;
+  opacity: 0;
+}
+
+.spinner {
+  display: none;
+  width: 18px;
+  height: 18px;
+  border: 3px solid rgba(255,255,255,.3);
+  border-radius: 50%;
+  border-top-color: #fff;
+  animation: spin 1s ease-in-out infinite;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  margin-top: -9px;
+  margin-left: -9px;
+}
+
+.btn-login.is-loading .spinner {
+  display: block;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.login-footer {
+  margin-top: 20px; /* 👈 reducido */
+  text-align: center;
+  font-size: 11px;
+  color: #aaa;
+}
